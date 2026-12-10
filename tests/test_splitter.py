@@ -29,3 +29,6 @@ def test_zero_people_raises():
 def test_negative_tip_raises():
     with pytest.raises(ValueError):
         per_person(50, 2, -5)
+def test_single person():
+    # 42.50 x 1.10 = 46.75
+    assert per_person(42.50, 1, 10) == D("46.75)
