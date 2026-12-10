@@ -5,5 +5,5 @@ to the cent so the group always covers the bill. Practice project.
 
 Run the tests with `pytest -q`.
 
-##Contributing
+## Contributing
 See [CONTRIBUTING.md] (CONTRIBUTING.md).
